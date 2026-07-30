@@ -9,9 +9,11 @@ def calculate_grade(marks):
     return "F"
  def average(marks_list):
     return sum(marks_list) / len(marks_list)
- def topper(marks_dict):
-     return max(marks_dict, key=marks_dict.get)
 if __name__ == "__main__":
- marks = 82
+ print("Enter 5 marks:/n")
+ marks=list();
+ for i in range(0,5):
+    marks[i]==int(input())
  print("Marks:", marks)
+ print("Average :",average(marks))
  print("Grade:", calculate_grade(marks))
